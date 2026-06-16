@@ -33,4 +33,4 @@ Thoracic Surgery Dataset (UCI Machine Learning Repository)
 
 ## Authors
 
-Nazila Rdi and Team
+Nazila Roudini and Team
